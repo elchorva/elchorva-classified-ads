@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Flat Cow Icon - Square</title>
+  <g fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Head -->
+    <circle cx="128" cy="100" r="44" fill="#fff6e0"/>
+    <!-- Eyes -->
+    <circle cx="114" cy="98" r="6" fill="#000"/>
+    <circle cx="142" cy="98" r="6" fill="#000"/>
+    <!-- Nose -->
+    <rect x="100" y="120" width="56" height="30" rx="15" ry="15" fill="#ffb3b3"/>
+    <circle cx="114" cy="135" r="2.5" fill="#000"/>
+    <circle cx="142" cy="135" r="2.5" fill="#000"/>
+    <!-- Horns -->
+    <path d="M94 68c-10-6-14-20-4-26s22 2 26 12" fill="#c58a5c"/>
+    <path d="M162 68c10-6 14-20 4-26s-22 2-26 12" fill="#c58a5c"/>
+    <!-- Ears -->
+    <path d="M88 96c-10 0-18-8-18-14s8-10 18-10" fill="#feeada"/>
+    <path d="M168 96c10 0 18-8 18-14s-8-10-18-10" fill="#feeada"/>
+    <!-- Body spot -->
+    <path d="M84 172c0-20 20-30 44-30s44 10 44 30-12 28-28 28h-32c-16 0-28-8-28-28z" fill="#fff6e0"/>
+    <circle cx="100" cy="184" r="12" fill="#3f3f46"/>
+  </g>
+</svg>
