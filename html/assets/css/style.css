@@ -6894,6 +6894,12 @@ a:focus {
   object-fit: cover;
   object-position: center;
 }
+
+/* Ensure all blog-img containers have consistent width */
+.blog-img {
+  width: 300px;
+  flex-shrink: 0;
+}
 .blog-section-two {
   padding: 70px 0;
   background: url(../img/bg/venue-bg.png) no-repeat;
